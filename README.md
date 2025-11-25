@@ -9,9 +9,11 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/Optima-CityU/Evolution_of_Kernels)
 ![GitHub](https://img.shields.io/github/license/Optima-CityU/Evolution_of_Kernels)
 
-**IMPORTANT**: This is a very early version, and is not ready for scale use. 
+**IMPORTANT**: This is a very early version, and is not ready for scale use.
 
 We are working hard with our corporators to provide a more stable and user-friendly version. The [roadmap](#roadmap) is shown below.
+
+[中文](README_CN.md) | [English](README.md)
 
 </div>
 
@@ -66,7 +68,7 @@ A container version is developing. However, the hardware requirements are still 
 - [x] Support Asynchronous operator performance evaluation
 - [ ] Support Single-Device Deployment for user testing
 - [ ] Provide a more stable and user-friendly deployment document
-- [ ] Support More Types of Devices/Kernels 
+- [ ] Support More Types of Devices/Kernels
     - [ ] Huawei Ascend / CANN
     - [ ] Nvidia GeForce / CUDA
     - [ ] AMD / ROCm
@@ -81,7 +83,7 @@ See the [open issues](https://github.com/Optima-CityU/Evolution_of_Kernels/issue
 We are more than welcome to contribute including developing code and ideas to improve our platform.
 + **Issue:** If you find a bug or you have any kind of concern regarding the correctness, please report us an [issue](https://github.com/Optima-CityU/Evolution_of_Kernels/issues).
 + **Profit Purpose:** If you intend to use LLM4AD for any profit-making purposes, please contact [us](mailto:siyuan.chen@my.cityu.edu.hk).
-  
+
 [(Back to top)](#table-of-contents)
 
 # Reference
@@ -90,13 +92,13 @@ If you find EoK helpful please cite:
 
 ```bibtex
 @misc{chen2025evolutionkernelsautomatedriscv,
-      title={Evolution of Kernels: Automated RISC-V Kernel Optimization with Large Language Models}, 
+      title={Evolution of Kernels: Automated RISC-V Kernel Optimization with Large Language Models},
       author={Siyuan Chen and Zhichao Lu and Qingfu Zhang},
       year={2025},
       eprint={2509.14265},
       archivePrefix={arXiv},
       primaryClass={cs.SE},
-      url={https://arxiv.org/abs/2509.14265}, 
+      url={https://arxiv.org/abs/2509.14265},
 }
 ```
 
