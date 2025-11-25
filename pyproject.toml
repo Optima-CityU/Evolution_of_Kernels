@@ -1,0 +1,16 @@
+[project]
+name = "eok"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cyclopts>=4.2.5",
+    "platformdirs>=4.5.0",
+]
+
+[project.scripts]
+"eok" = "eok.cli:cli_main"
+
+[tool.uv]
+package = true
